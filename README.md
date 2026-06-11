@@ -6,13 +6,13 @@ This project is incredibly special to me—**it is the final capstone project th
 
 ---
 
-## 👋 A Quick Note From Me (And an Invitation)
+##  A Quick Note From Me (And an Invitation)
 
 Hi, I'm Machuniah, a developer based in Nairobi, Kenya. I actually just started my programming journey earlier this year. 
 
 I poured over 200 hours of coding, late-night debugging, and constant refactoring into PAMEX. While I'm incredibly proud that it’s fully functional and processing real daily transactions, I know my code isn't perfect. Because I'm still near the beginning of my software development career, I am eager to learn how to write cleaner, more professional code.
 
-### 🔍 I would love your feedback!
+###  I would love your feedback!
 If you are an experienced developer, I would be genuinely grateful if you took a look under the hood. I am specifically looking for advice on:
 
 1. **Breaking up the Monolith:** Right now, the core logic lives in a massive script. What is the best strategy for a beginner to break this down into clean, separate modules?
@@ -27,7 +27,7 @@ Please feel free to open an **Issue**, start a **Discussion**, or drop a **Pull 
 
 ---
 
-## 🎯 The Real-World Problem It Solves
+##  The Real-World Problem It Solves
 
 Most off-the-shelf POS software is built either for retail *or* for appointment booking, but rarely both. A modern beauty salon does both simultaneously. A customer might walk in for a manicure, but also buy a bottle of perfume on their way out. 
 
@@ -38,17 +38,17 @@ Most off-the-shelf POS software is built either for retail *or* for appointment 
 
 ---
 
-## ✨ Key Features I Implemented
+##  Key Features I Implemented
 
-* **🔐 Real Security:** Passwords aren't stored in plain text—they are safely hashed using PBKDF2-HMAC-SHA256 with 100,000 iterations and unique salts. It also includes an automatic 30-minute idle timeout.(Took a painfully long time to understand how to do it.)
-* **📦 Live Stock Alerts:** Color-coded tracking (`🟢 Normal`, `🟡 Low Stock`, `🔴 Out of Stock`) so staff instantly know when inventory is running low without opening a separate report.
-* **📊 Reports & Visual Charts:** Built a reporting tool that generates 7-day sales trend charts using `matplotlib` and exports data to clean Excel (`.xlsx`), PDF, or text files.
-* **🎨 UI Themes:** Built a modern interface using `customtkinter` that supports both Light and Dark modes, saving the user's preference for the next time they open the app.
-* **🛠️ Safety Backups:** The system creates automatic, atomic backups before any critical file changes and maintains a rolling history of the last 10 backups to prevent data loss.
+* ** Real Security:** Passwords aren't stored in plain text—they are safely hashed using PBKDF2-HMAC-SHA256 with 100,000 iterations and unique salts. It also includes an automatic 30-minute idle timeout.(Took a painfully long time to understand how to do it.)
+* ** Live Stock Alerts:** Color-coded tracking (`🟢 Normal`, `🟡 Low Stock`, `🔴 Out of Stock`) so staff instantly know when inventory is running low without opening a separate report.
+* ** Reports & Visual Charts:** Built a reporting tool that generates 7-day sales trend charts using `matplotlib` and exports data to clean Excel (`.xlsx`), PDF, or text files.
+* ** UI Themes:** Built a modern interface using `customtkinter` that supports both Light and Dark modes, saving the user's preference for the next time they open the app.
+* ** Safety Backups:** The system creates automatic, atomic backups before any critical file changes and maintains a rolling history of the last 10 backups to prevent data loss.
 
 ---
 
-## 🏗️ How it Works (The Tech Stack)
+##  How it Works (The Tech Stack)
 
 * **Frontend:** Tkinter + CustomTkinter (For a responsive, modern desktop UI)
 * **Backend:** Python 3.8+ 
